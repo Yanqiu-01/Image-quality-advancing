@@ -1,0 +1,77 @@
+QWidget {
+    font: 14px 'Anthropic Serif SC', 'Source Han Serif SC', 'Noto Serif SC', serif;
+    color: #29243e;
+    selection-background-color: #714de5;
+    selection-color: white;
+}
+QMainWindow, #workspace { background: #f6f5fb; }
+QLabel { background: transparent; }
+#brand { font: bold 20px 'Anthropic Serif SC', 'Source Han Serif SC', 'Noto Serif SC', serif; color: #231e40; }
+#headline { font: bold 40px 'Anthropic Serif SC', 'Source Han Serif SC', 'Noto Serif SC', serif; color: #221b42; }
+#hint { color: #584f72; font-size: 16px; }
+#saveHint { color: #524b69; font-size: 14px; }
+#landingError { color: #ac3047; }
+QFrame#panel { background: white; border-radius: 17px; border: 1px solid #e8e5f1; }
+QFrame#path { background: #f7f6fb; border-radius: 9px; border: 1px solid #ece9f4; }
+#heading { font-weight: bold; font-size: 16px; }
+#count { background: #efeafd; color: #633fd5; font: bold 13px 'Anthropic Serif SC', 'Source Han Serif SC', 'Noto Serif SC', serif; border-radius: 7px; padding: 2px 7px; }
+#fieldLabel { color: #443f59; font-weight: 600; }
+#dimensions { color: #494161; font: 600 14px 'Anthropic Serif SC', 'Source Han Serif SC', 'Noto Serif SC', serif; }
+#status { color: #665e7a; font-size: 13px; }
+#percent { color: #6745d4; font: bold 13px 'Anthropic Serif SC', 'Source Han Serif SC', 'Noto Serif SC', serif; }
+QPushButton {
+    background: white;
+    border: 1px solid #dedbe9;
+    color: #3b3457;
+    padding: 7px 14px;
+    font-weight: 600;
+    border-radius: 10px;
+}
+QPushButton:hover { background: #f5f2ff; border-color: #c7bef6; }
+QPushButton:pressed { background: #eee9ff; }
+QPushButton:focus { border-color: #9476ff; }
+QPushButton#primary, QPushButton#run {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #8159f6, stop:1 #6341dc);
+    color: white;
+    border: 1px solid transparent;
+    font-size: 15px;
+    padding: 10px 19px;
+    border-radius: 12px;
+}
+QPushButton#primary:hover, QPushButton#run:hover { background: #7651ef; }
+QPushButton#primary:pressed, QPushButton#run:pressed { background: #5838c3; }
+QPushButton#primary:focus, QPushButton#run:focus { border-color: #4c28cb; }
+QPushButton#secondary { background: rgba(255,255,255,218); padding: 10px 18px; font-size: 15px; border-radius: 12px; }
+QPushButton#secondary:hover { background: white; border-color: #b5a5f2; }
+QPushButton#addImages { background: #ece7ff; color: #6543d4; border-color: transparent; }
+QPushButton#addImages:hover { background: #e4dcff; }
+QPushButton#link, QPushButton#subtle {
+    background: transparent;
+    padding: 5px 7px;
+    border: 1px solid transparent;
+    font-weight: 500;
+    color: #6540d5;
+    border-radius: 7px;
+}
+QPushButton#subtle { color: #726b86; }
+QPushButton#link:hover, QPushButton#subtle:hover { background: #f2effd; color: #582cc5; }
+QPushButton#link:focus, QPushButton#subtle:focus { border-color: #c1b5f7; }
+QFrame#modes { background: #f3f1f9; border: none; border-radius: 9px; }
+QPushButton#mode { background: transparent; color: #6c647e; padding: 4px 11px; border: none; border-radius: 7px; }
+QPushButton#mode:hover { color: #5531cc; }
+QPushButton#mode:checked { background: white; color: #643adc; }
+QPushButton:disabled, QPushButton#addImages:disabled, QPushButton#run:disabled {
+    background: #eeedf4; border-color: transparent; color: #a09aaf;
+}
+QPushButton#subtle:disabled, QPushButton#link:disabled { color: #b4afc0; background: transparent; }
+QLineEdit { color: #615b74; background: transparent; border: 0; padding: 0; font-size: 13px; }
+QLineEdit:focus { color: #362e50; }
+QListWidget { background: transparent; border: none; outline: none; }
+QSplitter::handle { background: transparent; }
+QProgressBar { border: 0; border-radius: 3px; background: #ede9fb; }
+QProgressBar::chunk { border-radius: 3px; background: #7650ec; }
+QScrollBar:vertical { border: none; background: transparent; width: 7px; margin: 0; }
+QScrollBar::handle:vertical { background: #d5cfe6; border-radius: 3px; min-height: 22px; }
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0; }
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical { background: transparent; }
+QToolTip { background: #ffffff; color: #30294d; border: 1px solid #d7d2e5; padding: 6px; }

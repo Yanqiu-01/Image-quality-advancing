@@ -1,0 +1,34 @@
+二次元人脸 4 倍放大器
+
+把一张或多张图片拖到 AnimeFaceUpscaler.exe 图标上，或双击程序后拖到窗口里。
+确认队列后，点“开始 4× 放大”。图片会逐张处理。
+
+每张结果都保存在对应原图的文件夹中。例如，“春日.jpg”会生成“春日_x4.png”。
+已有同名文件时，程序会依次使用“春日_x4_2.png”“春日_x4_3.png”等新文件名。
+想单独指定某张图的保存位置，选中它，点“另存为…”。
+
+也可以拖入文件夹。程序读取该层的图片，并跳过有对应原图的已放大结果。
+完成后，选中一张图片，可在“原图”“对比”“放大图”之间切换。
+在“对比”中左右拖动分隔线，左侧是原图，右侧是放大图。双击可让分隔线回到中间。
+“打开结果文件夹”会打开所选图片的保存目录。
+取消后再次点击“开始 4× 放大”，程序会继续处理未完成的图片。
+
+请整包移动程序，保留同一目录下的 AnimeFaceUpscaler.exe、anime_face_x4.pth 和 _internal。
+
+命令行调用示例
+AnimeFaceUpscaler.exe --cli "输入图片.jpg" "输出图片.png"
+命令行模式会写入指定的输出路径，已有结果会被覆盖。将两张已有图片直接拖到图标上会导入两张图片。
+
+本项目以 MIT + NO CLAUDE License (MITNC-1.0) 发布，详见 LICENSE.txt 与 NOTICE.md。
+图形界面基于 fengmic/AnimeUpScale 修改，采用 MIT 许可。原作者声明见 licenses/LICENSE-AnimeUpScale.txt。
+https://github.com/fengmic/AnimeUpScale/tree/17c7dcacbb6e2f7eb6ee851761495bc1f15d0b56
+
+程序动态加载 Qt、PySide6 和 Shiboken 6.8.3。许可文本见 licenses 文件夹。
+https://download.qt.io/archive/qt/6.8/6.8.3/submodules/
+https://code.qt.io/cgit/pyside/pyside-setup.git/tree/?h=v6.8.3
+
+操作图标来自 Lucide，许可文本见 licenses/LICENSE-Lucide.txt。
+https://lucide.dev/
+
+界面字体采用思源宋体（Source Han Serif SC，SIL OFL 1.1）与 Anthropic Serif 合并字体包，许可文本见 licenses/OFL-1.1-SourceHanSerif.txt。
+https://github.com/Yanqiu-01/suti-code

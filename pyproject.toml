@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "image-quality-advancing"
+version = "0.2.0"
+description = "4x anime face and background super-resolution desktop app and CLI"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "opencv-python>=4.8",
+    "Pillow>=10.0",
+    "psutil>=5.9",
+    "PySide6>=6.7",
+    "spandrel>=0.4",
+    "torch>=2.2",
+]
+
+[project.scripts]
+anime-face-upscaler = "animeupscale.__main__:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["infer_anime_sr"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+animeupscale = [
+    "assets/*",
+    "assets/fonts/*",
+    "assets/icons/*",
+]
